@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body{
+  font-family: "Roboto", sans-serif;
+  background-color: oklch(55.4% 0.135 66.442);
+  font-weight: bold;
+}
+/* font-group */
+.font-group{
+  font-size: 1.3rem;
+  text-transform: capitalize;
+  color: #000;
+}
+/* span-group */
+.span-group{
+  font-size: 1rem;
+  text-transform: capitalize;
+  color: #3e3d3d;
+}
+/* span-group */
+.price-group{
+  font-size: 1rem;
+  text-transform: capitalize;
+  color: #b70909;
+}
+/* font-title */
+.font-title{
+  font-size: 1.3rem;
+  text-transform: capitalize;
+  color: #000;
+}
+/* font-text */
+.font-text{
+  font-size: 1rem;
+  text-transform: capitalize;
+  transition: all .5s linear;
+  position: relative;
+  color: #454242;
+}
+.font-text:hover{
+  transition-duration: .5s;
+  opacity: 0.7;
+  color: white;
+  transform: translateY(-35%);
+}
+hr{
+  position: absolute;
+  bottom: -3px;
+  height: 5px;
+  left: 0;
+  width: 85%;
+  border: none;
+  outline: none;
+  background-color: blue;
+}
+/* font-desc */
+.font-desc{
+  color: #454242;
+  font-size: 0.9rem;
+}
+/* btn */
+.btn{
+  width: 130px;
+  display: block;
+  padding: 3px 0px;
+  border: 1px solid black;
+  transition: all 0.5s linear;
+  position: relative;
+  text-align: center;
+  text-transform: capitalize;
+  border-radius: 7px;
+}
+.btn:hover{
+  background-color: black;
+  transition-duration: 0.5s;
+  color: white;
+}
+/* shadow */
+.shadow:hover{
+  box-shadow: 10px 10px 10px gray;
+}
+.slick-slide > div{
+  margin: 0px 10px;
+}
