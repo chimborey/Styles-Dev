@@ -88,7 +88,8 @@ export const ShopContextProvider = ({children}) =>{
                   addToCart,
                   increaseQuantity,
                   decreaseQuantity,
-                  clearCart
+                  clearCart,
+                  removeFormCart
             }}>
                   {children}
             </ShopContext.Provider>
